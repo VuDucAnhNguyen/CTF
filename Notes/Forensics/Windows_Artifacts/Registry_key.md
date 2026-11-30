@@ -41,6 +41,15 @@ dpapi::blob /in:[blob_file] /masterkey:[masterkey]
 
 VD: [Homework](../../../Writeups/BKISC_CTF_2026/Forensics/Homework/writeup.md)
 
+**Luu ý:** khi phân tích trực tiếp máy đang chạy, có thể dùng lệnh:
+```
+privilege::debug
+sekurlsa::logonpasswords
+```
+`privilege::debug`: Cấp quyền SeDebugPrivilege cho tiến trình Mimikatz để nó đọc bộ nhớ của các tiến trình hệ thống khác
+
+`sekurlsa::logonpasswords`: Đọc thẳng bộ nhớ RAM của `lsass.exe` (Local Security Authority Subsystem Service) để lấy thông tin đăng nhập của user có phiên đăng nhập lưu trên RAM
+
 
 <br>
 
